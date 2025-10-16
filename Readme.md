@@ -34,3 +34,13 @@ Install dependencies using:
 
 ```bash
 pip install opencv-python mediapipe numpy pyautogui scikit-learn joblib
+
+## Clone the Repository
+
+To get a local copy of this project, run:
+
+```bash
+git clone https://github.com/DeepTensor-3070/HandGesture.git
+cd HandGestureController
+
+
